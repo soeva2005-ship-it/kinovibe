@@ -68,7 +68,7 @@ function buildFilmStrip(){const preview=[...allFilms,...allFilms,...allFilms];fi
 buildFilmStrip();
 spinButton.addEventListener("click",()=>{
  if(spinning)return;if(!remainingFilms.length)remainingFilms=[...allFilms];
- spinning=true;spinButton.disabled=true;spinButton.textContent="ПЛЁНКА ВРАЩАЕТСЯ…";rouletteResult.hidden=true;
+ spinning=true;spinButton.disabled=true;spinButton.textContent="ПЛЁНКА КРУТИТСЯ…";rouletteResult.hidden=true;
  rouletteLabel.textContent="ВЫБИРАЕМ ТВОЙ ФИЛЬМ";rouletteHint.textContent="Ещё немного — сейчас остановимся…";
  filmStrip.style.animation="none";filmStrip.style.transform="translateX(0)";void filmStrip.offsetWidth;
  const chosenIndex=Math.floor(Math.random()*remainingFilms.length),chosen=remainingFilms.splice(chosenIndex,1)[0];
