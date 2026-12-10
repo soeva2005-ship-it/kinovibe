@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#610200">
+  <meta name="description" content="КиноГид — фильмы, которые попадают в твоё настроение.">
+  <title>КиноГид — фильмы по настроению</title>
+
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j=0; j<document.scripts.length; j++) {
+        if (document.scripts[j].src===r) { return; }
+      }
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],
+      k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js?id=114991996", "ym");
+
+    ym(114991996, "init", {
+      ssr: true,
+      webvisor: true,
+      clickmap: true,
+      ecommerce: "dataLayer",
+      accurateTrackBounce: true,
+      trackLinks: true
+    });
+  </script>
+  <noscript>
+    <div>
+      <img src="https://mc.yandex.ru/watch/114991996"
+           style="position:absolute; left:-9999px;"
+           alt="">
+    </div>
+  </noscript>
+  <!-- /Yandex.Metrika counter -->
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#cover" aria-label="КиноГид">КиноГид</a>
+    <span class="topbar-note">СПЕЦПРОЕКТ ТЕЛЕГРАМ-КАНАЛА «КИНОВАЙБ»</span>
+    <a class="topbar-link" href="#index">СОДЕРЖАНИЕ ↘</a>
+  </header>
+  <main>
+    <section class="cover page-screen" id="cover">
+      <div class="cover-meta"><span>ТВОЙ ЛИЧНЫЙ КИНОГИД</span><span>ЛИСТАЙ, ЕСЛИ НЕ ЗНАЕШЬ, ЧТО ПОСМОТРЕТЬ</span></div>
+      <div class="cover-center">
+        <p class="eyebrow">СМОТРИ НЕ ПО ЖАНРУ. ПО ЧУВСТВУ.</p>
+        <h1>КиноГид</h1><p class="cover-channel">КиноВайб</p>
+        <p class="tagline">Фильмы, которые попадают<br>в твоё настроение</p>
+        <a class="round-link" href="#index" aria-label="Перейти к подборкам">↓</a>
+      </div>
+      <div class="cover-bottom"><span>ВОСЕМЬ НАСТРОЕНИЙ</span><span>ОДИН КИНОГИД</span></div>
+    </section>
+    <section class="index page-screen" id="index">
+      <div class="section-kicker"><span>СОДЕРЖАНИЕ</span><span>ВЫБЕРИ СВОЙ ВАЙБ</span></div>
+      <div class="index-intro">
+        <p class="eyebrow">НЕ ЗНАЕШЬ, ЧТО ВКЛЮЧИТЬ?</p>
+        <h2>Начни <em>с чувства</em></h2>
+        <p>Восемь настроений — выбери то, которое ближе именно сейчас.</p>
+        <p class="want">Хочу:</p>
+      </div>
+      <nav class="category-grid" id="categoryGrid" aria-label="Категории киноподборок"></nav>
+      <p class="index-footnote">ВОСЕМЬ ВАЙБОВ · МНОГО КИНО · НОЛЬ СЛУЧАЙНЫХ ВЫБОРОВ</p>
+    </section>
+    <div id="moodSections"></div>
+    <section class="end page-screen" id="end">
+      <p class="eyebrow">ПОСЛЕДНИЙ КАДР. НОВАЯ ИСТОРИЯ.</p>
+      <h2>Не знаешь,<br><em>что посмотреть?</em></h2>
+      <p class="end-copy">Доверь выбор удаче. Твой фильм уже заждался</p>
+      <div class="roulette" aria-live="polite">
+        <div class="film-strip-window"><div class="film-strip" id="filmStrip" aria-hidden="true"></div><div class="film-strip-center"></div></div>
+        <p class="roulette-result-label" id="rouletteLabel">ТВОЙ СЛУЧАЙНЫЙ КАДР</p>
+        <div class="roulette-result" id="rouletteResult" hidden></div>
+        <button class="roulette-button" id="spinButton" type="button">КРУТИТЬ КИНОЛЕНТУ</button>
+        <p class="roulette-hint" id="rouletteHint">Нажми — и кинолента выберет фильм за тебя</p>
+      </div>
+      <a class="telegram-link" href="https://t.me/kino_vibik" target="_blank" rel="noopener noreferrer"><span>БОЛЬШЕ КИНО И ВАЙБОВ</span><strong>КиноВайб ↗</strong></a>
+      <a class="back-link" href="#cover">НАВЕРХ ↑</a>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
